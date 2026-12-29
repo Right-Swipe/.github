@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://schneideror.com/RightSwipe/"><img src="img/banner.jpg" width="100%" alt="RightSwipe: a car on a rainbow boost hits the ball, high above the Skyline arena"></a>
+  <a href="https://www.playstanga.com/"><img src="img/banner.jpg" width="100%" alt="Stanga: a car on a rainbow boost hits the ball, high above the Skyline arena"></a>
 </p>
 
 <h3 align="center">Car football from the side, free in your browser</h3>
@@ -9,7 +9,7 @@
   Nothing to install. Best on a phone, held sideways.
 </p>
 
-<h3 align="center"><a href="https://schneideror.com/RightSwipe/">▶ Play RightSwipe</a></h3>
+<h3 align="center"><a href="https://www.playstanga.com/">▶ Play Stanga</a></h3>
 
 <p align="center">
   <img src="img/whale.jpg" width="49%" alt="A glowing whale leaps out of the goal on The Humiliation Street">
@@ -27,4 +27,3 @@
 </p>
 
 The game is in alpha and changes almost daily. The code, art and sound are original, and the physics is C++ running in your browser through WebAssembly.
-See [the code](https://github.com/SchneiderOr/RightSwipe) and [what's new](https://github.com/SchneiderOr/RightSwipe/blob/main/docs/CHANGELOG.md).
